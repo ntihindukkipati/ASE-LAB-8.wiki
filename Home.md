@@ -1,11 +1,11 @@
-ASE 
-LAB -TUTORIAL 8
-LOGIN PAGE:
+# ASE 
+## LAB -TUTORIAL 8
+**LOGIN PAGE:**
 ![LOGIN](https://user-images.githubusercontent.com/54405951/67153076-e7450b00-f2a8-11e9-89e2-208ee3a20ec6.png)
  
 In this, we have created a login page using the previous assignment bootstrap. This page takes the user name and password and upon clicking the login button it generates a token by a post method.
 
-HOME PAGE:
+**HOME PAGE:**
  ![Home ts file](https://user-images.githubusercontent.com/54405951/67153078-e7dda180-f2a8-11e9-91c3-30824568f789.png)
 Upon clicking the button get my token payload details it displays the details in app.js file details using the generated token.
 
